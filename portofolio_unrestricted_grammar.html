@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unrestricted Grammar | Nurul Fiqhranie Azizah Ashfar</title>
+<meta name="description" content="Portofolio tentang Unrestricted Grammar (Tata Bahasa Tipe-0) oleh Nurul Fiqhranie Azizah Ashfar, D121251009.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf6;--surface:#ffffff;--ink:#1f2937;--muted:#5b6575;--line:#e7e3d8;
+  --t0:#e0525a;--t1:#f0922b;--t2:#2fa66b;--t3:#2f6fed;--a2:#14b8a6;
+  --soft:#eef4ff;--soft2:#e8f8f5;--soft3:#fff1ea;--hl:#fff3b0;
+  --shadow:0 10px 30px rgba(47,111,237,.10);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1420;--surface:#171d2c;--ink:#e8ecf4;--muted:#a3adbf;--line:#273048;--t0:#ff7b82;--t1:#ffad57;--t2:#4cd491;--t3:#7aa5ff;--a2:#45d6c4;--soft:#18213a;--soft2:#12292b;--soft3:#2c1f1c;--hl:#5a4d12;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0f1420;--surface:#171d2c;--ink:#e8ecf4;--muted:#a3adbf;--line:#273048;--t0:#ff7b82;--t1:#ffad57;--t2:#4cd491;--t3:#7aa5ff;--a2:#45d6c4;--soft:#18213a;--soft2:#12292b;--soft3:#2c1f1c;--hl:#5a4d12;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-weight:600;font-size:1.1rem}
+.logo span{color:var(--t0)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:.9rem;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--t3)}
+.hero{position:relative;overflow:hidden;padding:80px 0 68px}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.6}
+.b1{width:340px;height:340px;background:var(--soft);right:-60px;top:-40px}
+.b2{width:260px;height:260px;background:var(--soft3);left:-80px;bottom:-60px}
+.b3{width:200px;height:200px;background:var(--soft2);right:28%;bottom:-70px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center}
+.eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--soft3);color:var(--t0);font-size:.82rem;font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,5.2vw,3.5rem);line-height:1.12;margin:18px 0 14px;letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--t0),var(--t1));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.08rem;color:var(--muted);max-width:560px;margin:0 0 24px}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;transition:transform .2s;border:0;cursor:pointer;font-family:inherit}
+.btn.p{background:linear-gradient(135deg,var(--t3),#5b8cff);color:#fff;box-shadow:var(--shadow)}
+.btn.s{background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.45;cursor:default;transform:none}
+.idcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);text-align:center}
+.avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-family:var(--serif);font-size:2.1rem;font-weight:600;color:#fff;background:linear-gradient(135deg,var(--t3),var(--a2) 55%,var(--t1))}
+.idcard h2{font-family:var(--serif);font-size:1.15rem;margin:0 0 4px;line-height:1.3}
+.nim{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:10px;background:var(--soft2);font-weight:600;font-size:.9rem;letter-spacing:.04em}
+.idcard p{margin:12px 0 0;color:var(--muted);font-size:.88rem}
+section{padding:68px 0}
+.alt{background:linear-gradient(180deg,var(--soft) 0%,transparent 100%)}
+.kicker{color:var(--t3);font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,3.5vw,2.3rem);margin:8px 0 14px;line-height:1.2}
+.sub{color:var(--muted);max-width:720px;margin:0 0 28px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.card h3{font-family:var(--serif);margin:0 0 8px;font-size:1.15rem}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.formula{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.2rem);text-align:center;padding:18px;border-radius:16px;background:var(--soft);margin:0 0 14px;font-weight:600}
+code,.mono{font-family:var(--mono);font-size:.92em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--soft);}
+/* nested */
+.nest{padding:12px;border-radius:18px;background:var(--t0);color:#fff}
+.nest .n{padding:12px;border-radius:14px;margin-top:8px}
+.n1{background:var(--t1)}.n2{background:var(--t2)}.n3{background:var(--t3)}
+.nest b{display:block;font-size:.85rem}
+.nest small{opacity:.92}
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--soft)}
+tr:last-child td{border-bottom:0}
+.dotl{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+tr.hl td{background:var(--soft3)}
+/* stepper */
+.stepper{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin:0 0 20px}
+.rule{font-family:var(--mono);font-size:.88rem;padding:8px 12px;border-radius:10px;background:var(--soft);border:1px solid transparent}
+.rule.on{background:var(--hl);border-color:var(--t1);font-weight:600}
+.strbox{font-family:var(--mono);font-size:clamp(1.7rem,6vw,2.8rem);letter-spacing:.14em;text-align:center;padding:22px 10px;border-radius:16px;background:var(--soft2);margin-bottom:14px;overflow-x:auto;white-space:nowrap}
+.strbox mark{background:var(--hl);color:inherit;border-radius:6px;padding:0 2px}
+.expl{min-height:78px;color:var(--muted);font-size:.96rem}
+.expl b{color:var(--ink)}
+.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.prog{flex:1;min-width:120px;height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--t3),var(--a2));transition:width .3s}
+/* tape */
+.tape{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:16px 0 8px}
+.cell{width:54px;height:54px;border-radius:10px;border:2px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:1.3rem;background:var(--surface);position:relative;transition:background .3s}
+.cell.X{background:#ffd9dc;color:#7a1b22}.cell.Y{background:#d9e6ff;color:#173b8f}.cell.Z{background:#d2f3e1;color:#14573a}
+.cell.head{border-color:var(--t1)}
+.cell.head::after{content:"▲";position:absolute;bottom:-22px;left:50%;transform:translateX(-50%);color:var(--t1);font-size:.85rem}
+.eq{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.eq span{padding:12px 20px;border-radius:14px;font-weight:600;color:#fff}
+.eq i{font-style:normal;font-size:1.5rem;font-weight:700}
+.sum{counter-reset:s;display:grid;gap:12px;padding:0;list-style:none;margin:0}
+.sum li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px 16px 62px;position:relative}
+.sum li::before{content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;background:var(--t3)}
+.sum li:nth-child(2)::before{background:var(--t1)}.sum li:nth-child(3)::before{background:var(--t2)}.sum li:nth-child(4)::before{background:var(--t0)}
+footer{padding:36px 0 44px;text-align:center;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:820px){.hero{padding:44px 0 48px}.hero .wrap,.two{grid-template-columns:1fr}nav ul{gap:12px;font-size:.8rem}section{padding:48px 0}.cell{width:44px;height:44px}}
+@media (max-width:560px){nav ul li:nth-child(n+4){display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#beranda">Tipe<span>-0</span></a>
+  <ul><li><a href="#apa">Definisi</a></li><li><a href="#beda">Perbedaan</a></li><li><a href="#produksi">Aturan Produksi</a></li><li><a href="#mesin">Mesin Turing</a></li><li><a href="#rangkum">Rangkuman</a></li></ul>
+</nav></div></header>
+
+<main>
+<div class="hero" id="beranda">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Teori Bahasa dan Automata</span>
+      <h1><em>Unrestricted Grammar</em>: tata bahasa tanpa batasan</h1>
+      <p class="lead">Tingkatan paling berkuasa pada Hierarki Chomsky (Tipe-0). Halaman ini membahas definisi, perbedaannya dengan tiga grammar lain, cara kerja aturan produksi, dan Mesin Turing sebagai mesin pengenalnya.</p>
+      <a class="btn p" href="#apa">Mulai Belajar</a> <a class="btn s" href="#produksi">Coba Derivasi</a>
+    </div>
+    <div class="idcard">
+      <div class="avatar">N</div>
+      <h2>Nurul Fiqhranie Azizah Ashfar</h2>
+      <span class="nim">NIM D121251009</span>
+      <p>Portofolio pembelajaran, 2026</p>
+    </div>
+  </div>
+</div>
+
+<section id="apa"><div class="wrap rv">
+  <span class="kicker">1 · Apa itu?</span>
+  <h2 class="t">Definisi Unrestricted Grammar</h2>
+  <p class="sub">Sebuah tata bahasa formal didefinisikan oleh empat komponen. Pada Tipe-0, bentuk aturan produksinya tidak dibatasi sama sekali, selain sisi kiri tidak boleh kosong.</p>
+  <div class="two">
+    <div class="card">
+      <div class="formula">G = (V, Σ, P, S)</div>
+      <div class="chips"><span class="chip">V: himpunan variabel</span><span class="chip">Σ: himpunan terminal</span><span class="chip">P: aturan produksi</span><span class="chip">S: simbol awal</span></div>
+    </div>
+    <div class="card">
+      <div class="formula">α → β</div>
+      <p>α ∈ (V ∪ Σ)⁺ memuat <b>sekurang-kurangnya satu variabel</b>, dan β ∈ (V ∪ Σ)* boleh berupa string apa pun, termasuk string kosong (ε).</p>
+      <p>Disebut “tanpa batasan” karena tidak ada syarat sisi kiri berupa satu variabel, tidak ada syarat konteks, dan tidak ada syarat panjang string tidak boleh menyusut.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:22px">
+    <h3>Bahasa yang dihasilkan</h3>
+    <p>Bahasa yang dihasilkan disebut <b>Recursively Enumerable Language (RE)</b>, yaitu kelas bahasa terluas yang dapat dikenali melalui komputasi.</p>
+  </div>
+</div></section>
+
+<section id="beda" class="alt"><div class="wrap">
+  <div class="rv"><span class="kicker">2 · Perbedaan</span>
+  <h2 class="t">Posisi pada Hierarki Chomsky</h2>
+  <p class="sub">Keempat tipe membentuk hierarki bersarang: setiap tipe merupakan himpunan bagian dari tipe di atasnya. Semakin ke luar, semakin sedikit batasan dan semakin luas bahasa yang dihasilkan.</p></div>
+  <div class="two rv" style="align-items:center;margin-bottom:26px">
+    <div class="nest"><b>Tipe-0 · Unrestricted</b><small>Recursively Enumerable</small>
+      <div class="n n1"><b>Tipe-1 · Context-Sensitive</b>
+        <div class="n n2"><b>Tipe-2 · Context-Free</b>
+          <div class="n n3"><b>Tipe-3 · Regular</b></div></div></div></div>
+    <div class="card"><h3>Intinya</h3><p>Tipe-3 menghasilkan bahasa paling sederhana, sedangkan Tipe-0 menghasilkan semua bahasa yang dapat dikomputasi. Setiap bahasa Tipe-3 juga merupakan bahasa Tipe-2, Tipe-1, dan Tipe-0.</p></div>
+  </div>
+  <div class="tw rv"><table>
+    <tr><th>Tipe</th><th>Nama</th><th>Bentuk aturan</th><th>Batasan</th><th>Mesin pengenal</th></tr>
+    <tr><td><span class="dotl" style="background:var(--t3)"></span>3</td><td>Regular</td><td class="mono">A → aB, A → a</td><td>Satu terminal, atau terminal + satu variabel</td><td>Finite Automaton</td></tr>
+    <tr><td><span class="dotl" style="background:var(--t2)"></span>2</td><td>Context-Free</td><td class="mono">A → γ</td><td>Sisi kiri satu variabel tunggal</td><td>Pushdown Automaton</td></tr>
+    <tr><td><span class="dotl" style="background:var(--t1)"></span>1</td><td>Context-Sensitive</td><td class="mono">αAβ → αγβ</td><td>Bergantung konteks, |α| ≤ |β|</td><td>Linear Bounded Automaton</td></tr>
+    <tr class="hl"><td><span class="dotl" style="background:var(--t0)"></span>0</td><td><b>Unrestricted</b></td><td class="mono">α → β</td><td>Tidak ada batasan; string boleh menyusut</td><td><b>Turing Machine</b></td></tr>
+  </table></div>
+</div></section>
+
+<section id="produksi"><div class="wrap">
+  <div class="rv"><span class="kicker">3 · Aturan produksi</span>
+  <h2 class="t">Bagaimana aturan produksi bekerja</h2>
+  <p class="sub">Pada setiap langkah, kita mencari bagian string yang cocok dengan sisi kiri sebuah aturan, lalu menggantinya dengan sisi kanan. Contoh berikut menghasilkan bahasa L = { aⁿbⁿcⁿ | n ≥ 1 }, yang tidak dapat dihasilkan oleh grammar bebas konteks. Tekan “Berikutnya” untuk menurunkan string aabbcc (n = 2).</p></div>
+  <div class="stepper rv">
+    <div class="rules" id="rules"></div>
+    <div class="strbox" id="str" aria-live="polite">S</div>
+    <div class="expl" id="expl"></div>
+    <div class="ctrl">
+      <button class="btn s" id="prev" type="button">← Sebelumnya</button>
+      <button class="btn p" id="next" type="button">Berikutnya →</button>
+      <button class="btn s" id="reset" type="button">Ulangi</button>
+      <div class="prog"><i id="bar"></i></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="mesin" class="alt"><div class="wrap">
+  <div class="rv"><span class="kicker">4 · Mesin pengenal</span>
+  <h2 class="t">Mesin Turing</h2>
+  <p class="sub">Ya, ada mesin yang mengenali bahasa Tipe-0, yaitu Mesin Turing (Alan Turing, 1936). Mesin ini memiliki tiga komponen: pita tak terbatas sebagai memori, kepala baca/tulis yang bergerak ke kiri atau kanan, dan sekumpulan status.</p></div>
+  <div class="two rv">
+    <div class="card"><h3>Fungsi transisi</h3>
+      <div class="formula">δ(q, a) = (p, b, R)</div>
+      <p>Pada status q mesin membaca a, menulis b, menggeser kepala ke kanan (R), lalu berpindah ke status p. Hasil akhirnya dapat berupa <b>terima</b>, <b>tolak</b>, atau berjalan tanpa henti (loop) untuk string yang bukan anggota bahasa.</p></div>
+    <div class="card"><h3>Simulasi: mengenali aabbcc</h3>
+      <div class="tape" id="tape" style="margin-bottom:26px"></div>
+      <p id="tnote" style="text-align:center">Strategi: tandai satu a (X), satu b (Y), dan satu c (Z), lalu ulangi.</p>
+      <div class="ctrl" style="justify-content:center"><button class="btn s" id="tprev" type="button">←</button><button class="btn p" id="tnext" type="button">Langkah berikutnya →</button><button class="btn s" id="treset" type="button">Ulangi</button></div></div>
+  </div>
+  <div class="card rv" style="margin-top:22px;text-align:center"><h3>Kesetaraan</h3>
+    <div class="eq"><span style="background:var(--t0)">Unrestricted Grammar</span><i>⇔</i><span style="background:var(--t1)">Mesin Turing</span><i>⇔</i><span style="background:var(--t3)">Bahasa RE</span></div></div>
+</div></section>
+
+<section id="rangkum"><div class="wrap rv">
+  <span class="kicker">5 · Rangkuman</span>
+  <h2 class="t">Empat poin penting</h2>
+  <ol class="sum">
+    <li><b>Definisi.</b> Tata bahasa dengan aturan produksi paling bebas, berbentuk α → β.</li>
+    <li><b>Hierarki.</b> Berada di puncak Hierarki Chomsky dan mencakup Tipe-1, Tipe-2, dan Tipe-3.</li>
+    <li><b>Cara kerja.</b> Menulis ulang string dengan mencocokkan sisi kiri dan menggantinya dengan sisi kanan.</li>
+    <li><b>Mesin pengenal.</b> Dikenali oleh Mesin Turing, dengan kelas bahasa Recursively Enumerable.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer><div class="wrap">Disusun oleh <b>Nurul Fiqhranie Azizah Ashfar</b> · NIM D121251009 · © 2026</div></footer>
+
+<script>
+document.documentElement.classList.add("js");
+(function(){
+  var els=document.querySelectorAll(".rv");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});els.forEach(function(e){io.observe(e)});}
+  var $=function(i){return document.getElementById(i)};
+  /* derivasi */
+  var R=["S → aSBC","S → aBC","CB → BC","aB → ab","bB → bb","bC → bc","cC → cc"];
+  var D=[
+   {s:"S",r:-1,h:[0,0],t:"Kita mulai dari <b>simbol awal S</b>. Belum ada aturan yang dipakai."},
+   {s:"aSBC",r:0,h:[0,4],t:"Aturan 1 mengganti S dengan aSBC. Ini menambahkan satu a, satu B, dan satu C sekaligus, sehingga jumlahnya tetap seimbang."},
+   {s:"aaBCBC",r:1,h:[1,4],t:"Aturan 2 mengganti S dengan aBC dan mengakhiri pembangkitan. Sekarang ada dua a, dua B, dan dua C."},
+   {s:"aaBBCC",r:2,h:[3,5],t:"Aturan 3 menukar CB menjadi BC. Sisi kiri aturan ini berisi <b>dua simbol</b>, sehingga bukan aturan bebas konteks. Penukaran ini membuat semua B berkumpul di depan semua C."},
+   {s:"aabBCC",r:3,h:[1,3],t:"Aturan 4 mengubah aB menjadi ab. B pertama berubah menjadi terminal karena berada tepat setelah a."},
+   {s:"aabbCC",r:4,h:[2,4],t:"Aturan 5 mengubah bB menjadi bb. B berikutnya menjadi terminal karena didahului b."},
+   {s:"aabbcC",r:5,h:[3,5],t:"Aturan 6 mengubah bC menjadi bc. C pertama menjadi terminal karena didahului b."},
+   {s:"aabbcc",r:6,h:[4,6],t:"Aturan 7 mengubah cC menjadi cc. Semua simbol kini terminal, jadi <b>aabbcc ∈ L</b>. Proses selesai."}
+  ];
+  var i=0;
+  $("rules").innerHTML=R.map(function(x,k){return '<div class="rule" id="r'+k+'">'+(k+1)+'. '+x+'</div>'}).join("");
+  function draw(){
+    var d=D[i],s=d.s,h=d.h;
+    $("str").innerHTML=h[1]>h[0]?s.slice(0,h[0])+"<mark>"+s.slice(h[0],h[1])+"</mark>"+s.slice(h[1]):s;
+    if(d.r===-1)$("str").innerHTML=s;
+    $("expl").innerHTML="<b>Langkah "+i+" dari "+(D.length-1)+".</b> "+d.t;
+    for(var k=0;k<R.length;k++)$("r"+k).className="rule"+(k===d.r?" on":"");
+    $("bar").style.width=(i/(D.length-1)*100)+"%";
+    $("prev").disabled=i===0;$("next").disabled=i===D.length-1;
+  }
+  $("next").onclick=function(){if(i<D.length-1){i++;draw()}};
+  $("prev").onclick=function(){if(i>0){i--;draw()}};
+  $("reset").onclick=function(){i=0;draw()};
+  draw();
+  /* pita */
+  var M=[[0,"X","Tandai a pertama dengan X."],[2,"Y","Cari b pertama, tandai dengan Y."],[4,"Z","Cari c pertama, tandai dengan Z."],[1,"X","Ulangi: tandai a kedua dengan X."],[3,"Y","Tandai b kedua dengan Y."],[5,"Z","Tandai c kedua dengan Z. Semua simbol berpasangan."]];
+  var j=0;
+  function tdraw(){
+    var c=["a","a","b","b","c","c"],cls=["","","","","",""];
+    for(var k=0;k<j;k++){c[M[k][0]]=M[k][1];cls[M[k][0]]=M[k][1]}
+    $("tape").innerHTML=c.map(function(ch,k){return '<div class="cell '+cls[k]+((j>0&&M[j-1][0]===k)?" head":"")+'">'+ch+'</div>'}).join("");
+    $("tnote").textContent=j===0?"Strategi: tandai satu a (X), satu b (Y), dan satu c (Z), lalu ulangi.":(j===M.length?"✔ Status TERIMA: semua simbol tertandai berpasangan.":M[j-1][2]);
+    $("tprev").disabled=j===0;$("tnext").disabled=j===M.length;
+  }
+  $("tnext").onclick=function(){if(j<M.length){j++;tdraw()}};
+  $("tprev").onclick=function(){if(j>0){j--;tdraw()}};
+  $("treset").onclick=function(){j=0;tdraw()};
+  tdraw();
+})();
+</script>
+</body>
+</html>
