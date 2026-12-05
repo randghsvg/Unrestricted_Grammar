@@ -103,6 +103,9 @@ tr.hl td{background:var(--soft3)}
 .sum li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px 16px 62px;position:relative}
 .sum li::before{content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;background:var(--p5)}
 .sum li:nth-child(2)::before{background:var(--p4);color:var(--ink)}.sum li:nth-child(3)::before{background:var(--p3);color:var(--ink)}.sum li:nth-child(4)::before{background:var(--p2);color:var(--ink)}
+.refs{margin:0;padding-left:28px;color:var(--ink)}
+.refs li{padding-left:8px;margin:0 0 14px;line-height:1.8}
+.refs li::marker{color:var(--pink);font-weight:600}
 footer{padding:36px 0 44px;text-align:center;color:var(--muted);font-size:.88rem;border-top:4px solid var(--pink-soft)}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
 .js .rv.in{opacity:1;transform:none}
@@ -131,7 +134,7 @@ footer{padding:36px 0 44px;text-align:center;color:var(--muted);font-size:.88rem
 <body>
 <header><div class="wrap"><nav>
   <a class="logo" href="#beranda">Tipe<span>-0</span></a>
-  <ul><li><a href="#video">Video</a></li><li><a href="#apa">Definisi</a></li><li><a href="#beda">Perbedaan</a></li><li><a href="#produksi">Aturan Produksi</a></li><li><a href="#mesin">Mesin Turing</a></li><li><a href="#rangkum">Rangkuman</a></li></ul>
+  <ul><li><a href="#video">Video</a></li><li><a href="#apa">Definisi</a></li><li><a href="#beda">Perbedaan</a></li><li><a href="#produksi">Aturan Produksi</a></li><li><a href="#mesin">Mesin Turing</a></li><li><a href="#rangkum">Rangkuman</a></li><li><a href="#referensi">Referensi</a></li></ul>
 </nav></div></header>
 
 <main>
@@ -242,6 +245,14 @@ footer{padding:36px 0 44px;text-align:center;color:var(--muted);font-size:.88rem
     <li><b>Hierarki.</b> Berada di puncak Hierarki Chomsky dan mencakup Tipe-1, Tipe-2, dan Tipe-3.</li>
     <li><b>Cara kerja.</b> Menulis ulang string dengan mencocokkan sisi kiri dan menggantinya dengan sisi kanan.</li>
     <li><b>Mesin pengenal.</b> Dikenali oleh Mesin Turing, dengan kelas bahasa Recursively Enumerable.</li>
+  </ol>
+</div></section>
+<section id="referensi"><div class="wrap rv">
+  <h2 class="t">Referensi</h2>
+  <ol class="refs">
+    <li>Hopcroft, J. E., Motwani, R., &amp; Ullman, J. D. (2007). <i>Introduction to automata theory, languages, and computation</i> (3rd ed.). Pearson/Addison-Wesley.</li>
+    <li>Linz, P. (2017). <i>An introduction to formal languages and automata</i> (6th ed.). Jones &amp; Bartlett Learning.</li>
+    <li>Sipser, M. (2013). <i>Introduction to the theory of computation</i> (3rd ed.). Cengage Learning.</li>
   </ol>
 </div></section>
 </main>
